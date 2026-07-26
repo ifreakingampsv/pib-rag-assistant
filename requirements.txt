@@ -1,0 +1,7 @@
+requests
+beautifulsoup4
+langchain-text-splitters
+python-dotenv
+google-generativeai
+chromadb
+streamlit
